@@ -1,0 +1,27 @@
+server/cmd/migrate/main.go
+  s_ca818a4b6cc95b::t_cf6f19143ef82d 10,13,933,941-1169,1418-1423,1432-1433,1435-1437,1505-1515
+server/cmd/migrate/migrate_concurrent_index_timeouts_test.go
+  s_ca818a4b6cc95b::t_3f7a154a3410be 1-584,588-632,636-676,680-754
+  s_ca818a4b6cc95b::t_15ca993ccd065a 585-587,633-635,677-679
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "19ba5a28007817aaf0a9f89e2fb42cbf6dcf0711",
+  "prompts": {},
+  "sessions": {
+    "s_ca818a4b6cc95b": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "9979df66-66c1-4692-9afb-94952271a0d0",
+        "model": "gemini-4-neon-high"
+      },
+      "human_author": "songhuili <30837255+songhuili@users.noreply.github.com>"
+    }
+  },
+  "trace_turns": {
+    "t_15ca993ccd065a": 1,
+    "t_3f7a154a3410be": 1,
+    "t_cf6f19143ef82d": 1
+  }
+}
