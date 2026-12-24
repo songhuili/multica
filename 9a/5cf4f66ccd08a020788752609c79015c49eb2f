@@ -1,0 +1,50 @@
+.env.example
+  h_25142fa61a606a 129-133
+apps/docs/content/docs/autopilots.fr.mdx
+  h_25142fa61a606a 68
+apps/docs/content/docs/autopilots.ja.mdx
+  h_25142fa61a606a 68
+apps/docs/content/docs/autopilots.ko.mdx
+  h_25142fa61a606a 68
+apps/docs/content/docs/autopilots.mdx
+  h_25142fa61a606a 68
+apps/docs/content/docs/autopilots.pt-BR.mdx
+  h_25142fa61a606a 68
+apps/docs/content/docs/autopilots.zh-Hant.mdx
+  h_25142fa61a606a 68
+apps/docs/content/docs/autopilots.zh.mdx
+  h_25142fa61a606a 68
+apps/docs/content/docs/environment-variables.fr.mdx
+  h_25142fa61a606a 50
+apps/docs/content/docs/environment-variables.ja.mdx
+  h_25142fa61a606a 50
+apps/docs/content/docs/environment-variables.ko.mdx
+  h_25142fa61a606a 50
+apps/docs/content/docs/environment-variables.mdx
+  h_25142fa61a606a 50
+apps/docs/content/docs/environment-variables.pt-BR.mdx
+  h_25142fa61a606a 50
+apps/docs/content/docs/environment-variables.zh-Hant.mdx
+  h_25142fa61a606a 50
+apps/docs/content/docs/environment-variables.zh.mdx
+  h_25142fa61a606a 50
+server/internal/scheduler/jobs_autopilot.go
+  h_25142fa61a606a 41-46,385-405,410-413,415-416,421
+server/internal/scheduler/jobs_autopilot_jitter_test.go
+  h_25142fa61a606a 116-244
+server/internal/service/cron.go
+  h_25142fa61a606a 125-161
+server/internal/service/cron_test.go
+  h_25142fa61a606a 310-343
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "9a5cf4f66ccd08a020788752609c79015c49eb2f",
+  "prompts": {},
+  "humans": {
+    "h_25142fa61a606a": {
+      "author": "songhuili <30837255+songhuili@users.noreply.github.com>"
+    }
+  }
+}
